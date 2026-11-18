@@ -15,7 +15,7 @@
 
 <p align="center"
   
-##### [ata](https://suicideindulgence.atabook.org/)
+##### [ata](https://mlsanthr0py.atabook.org/)
 
 <p align="center">
     <img src="https://64.media.tumblr.com/297db68132ee7d546f18c72fd84f1fef/7794ecd03cf02fee-21/s1280x1920/cf8fd124e94f01cb8820a10cf79b37e75fb8a1c2.pnj" />
