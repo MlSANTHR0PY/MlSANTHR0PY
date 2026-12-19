@@ -20,6 +20,7 @@
 <p align="center"
 
 <details><summary> $${\color{#a61e1e} nominations }$$ </summary>
+    
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1582597201966669874/image.png?ex=6b235400&is=6b220280&hm=7d49279877ec433d21751293c0ed32d273ed385d705e1a22575651db96b24097&" alt="meowww why isn't this working euuu" />
 </p>
