@@ -20,11 +20,13 @@
 <p align="center"
   </p></details>
 <details><summary> $${\color{#a61e1e} nominations }$$ </summary>
+
     
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1582597201966669874/image.png?ex=6b235400&is=6b220280&hm=7d49279877ec433d21751293c0ed32d273ed385d705e1a22575651db96b24097&" alt="meowww why isn't this working euuu" />
 </p>
-
+  </p></details>
+  
 <p align="center">
     <img src="https://64.media.tumblr.com/297db68132ee7d546f18c72fd84f1fef/7794ecd03cf02fee-21/s1280x1920/cf8fd124e94f01cb8820a10cf79b37e75fb8a1c2.pnj" />
 </p>
