@@ -19,7 +19,7 @@
 
 <p align="center"
   </p></details>
-<details><summary> $${\color{#a61e1e} nominations }$$ </summary>
+<div align="center"> <details><summary> $${\color{#a61e1e} nominations }$$ </summary>
 
     
 <p align="center">
