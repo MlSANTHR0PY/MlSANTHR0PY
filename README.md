@@ -21,9 +21,21 @@
   </p></details>
 <div align="center"> <details><summary> $${\color{#a61e1e} nominations }$$ </summary>
 
-    
+
+@pt-pokemon
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1582597201966669874/image.png?ex=6b235400&is=6b220280&hm=7d49279877ec433d21751293c0ed32d273ed385d705e1a22575651db96b24097&" alt="meowww why isn't this working euuu" />
+</p>
+
+@pt-everypony
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1583987631447081051/pt_rex.png?ex=6b2862f0&is=6b271170&hm=fcf66ec82a6b87b67f3e8fd3ba0d4d4d9bb55291956f36bf33db5f31519f3d23&" alt="meowww why isn't this working euuu" />
+</p>
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1583987650950598756/rex_kin.png?ex=6b2862f5&is=6b271175&hm=9bccd643897356bdb0ab85b8854588bf9d9d3acd3102e5b2daaac1276232cabd&" alt="meowww why isn't this working euuu" />
+</p>
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1583987674799145100/rexgin.png?ex=6b2862fa&is=6b27117a&hm=3e1e639a0fa23ddbc5810ee226fc320e5ff6c68379c10052d3689634bd514b53&" alt="meowww why isn't this working euuu" />
 </p>
   </p></details>
   
