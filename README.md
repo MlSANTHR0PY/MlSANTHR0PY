@@ -1,5 +1,4 @@
-<img width="288" height="28" alt="image" src="https://github.com/user-attachments/assets/861590aa-dd1e-4073-857f-f7c49ac7ba13" />
-<img width="255" height="26" alt="lopunny" src="https://github.com/user-attachments/assets/2a91cda0-b207-4ce1-8932-a2afa67c11ef" />
+
 <p align="center">
     <img src="tumblr_194f7aa8140407f7ee584838dc1b322c_39a61c3b_1280.png" />
 </p>
