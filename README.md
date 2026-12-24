@@ -1,3 +1,5 @@
+<img width="288" height="28" alt="image" src="https://github.com/user-attachments/assets/861590aa-dd1e-4073-857f-f7c49ac7ba13" />
+<img width="255" height="26" alt="lopunny" src="https://github.com/user-attachments/assets/2a91cda0-b207-4ce1-8932-a2afa67c11ef" />
 <p align="center">
     <img src="tumblr_194f7aa8140407f7ee584838dc1b322c_39a61c3b_1280.png" />
 </p>
@@ -24,23 +26,26 @@
 
 @pt-pokemon
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1582597201966669874/image.png?ex=6b235400&is=6b220280&hm=7d49279877ec433d21751293c0ed32d273ed385d705e1a22575651db96b24097&" alt="meowww why isn't this working euuu" />
+<img width="255" height="26" alt="lopunny" src="https://github.com/user-attachments/assets/fcf859c4-c08d-4493-8e59-e400ea8c97be" />
 </p>
 
 @pt-everypony
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1583987631447081051/pt_rex.png?ex=6b2862f0&is=6b271170&hm=fcf66ec82a6b87b67f3e8fd3ba0d4d4d9bb55291956f36bf33db5f31519f3d23&" alt="meowww why isn't this working euuu" />
+<img width="340" height="31" alt="pt_rex" src="https://github.com/user-attachments/assets/0293f6b3-b918-49d2-86c1-db41f74ae386" />
 </p>
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1583987650950598756/rex_kin.png?ex=6b2862f5&is=6b271175&hm=9bccd643897356bdb0ab85b8854588bf9d9d3acd3102e5b2daaac1276232cabd&" alt="meowww why isn't this working euuu" />
+    <img width="360" height="34" alt="rex_kin" src="https://github.com/user-attachments/assets/50864f79-44f4-4dce-ba1f-0d63ef65a804" />
 </p>
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1583987674799145100/rexgin.png?ex=6b2862fa&is=6b27117a&hm=3e1e639a0fa23ddbc5810ee226fc320e5ff6c68379c10052d3689634bd514b53&" alt="meowww why isn't this working euuu" />
+    <img width="364" height="41" alt="rexgin" src="https://github.com/user-attachments/assets/247f4649-ce7b-4ce5-9beb-f93dfddeed05" />
+
+
 </p>
 
 @PT-LIMINAL-TITLES
+
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/1431900682734010480/1585516518496800838/image.png?ex=6b2df2d3&is=6b2ca153&hm=8598db55352c57b2898951f15a0486a6b1e680c0b326fc64b38325de7fa99457&" alt="meowww why isn't this working euuu" />
+<img width="288" height="28" alt="image" src="https://github.com/user-attachments/assets/a12a421a-c236-4b83-9068-03a9ea78c7f2" />
 </p>
   </p></details>
   
